@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Groceries",
+    "content": "Milk, eggs, bread, coffee"
+  },
+  {
+    "title": "Async notes",
+    "content": "run_in_executor offloads blocking calls (like pypdf parsing) to a thread pool so the event loop stays free."
+  },
+  {
+    "title": "MCP server ideas",
+    "content": "Try adding a delete_note tool, or swap the JSON file for SQLite."
+  },
+  {
+    "title": "Meeting recap",
+    "content": "Discussed job queue design: asyncio.Queue with a pool of worker coroutines, each pulling jobs off the queue."
+  }
+]
